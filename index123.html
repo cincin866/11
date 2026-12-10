@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Konewka SA</title>
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: Poppins, Arial, sans-serif;
+    margin: 0;
+    color: #2a2233;
+    line-height: 1.6;
+    background: linear-gradient(160deg, #f7a1c6, #e7a6e3, #d9bbfa);
+  }
+
+  .page {
+    max-width: 960px;
+    margin: 24px auto;
+    background: #fff6fc;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(90, 40, 140, 0.2);
+  }
+
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 20px 40px;
+  }
+  .logo { font-size: 22px; font-weight: bold; }
+  .logo span { color: #b27cf5; }
+  nav a {
+    margin-left: 20px;
+    color: #2a2233;
+    text-decoration: none;
+    font-size: 14px;
+  }
+  nav a:hover { color: #b27cf5; }
+
+  section { padding: 40px; text-align: center; }
+  h1 { font-size: 34px; line-height: 1.2; }
+  h2 { font-size: 24px; }
+  p { color: #6f6579; }
+
+  .btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #f28bbd, #b27cf5);
+    color: white;
+    padding: 12px 26px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.2s;
+  }
+  .btn:hover { transform: translateY(-3px); box-shadow: 0 6px 16px rgba(178, 124, 245, 0.5); }
+  .btn.white { background: white; color: #2a2233; border: 2px solid #b27cf5; }
+
+  .circle {
+    width: 160px;
+    height: 160px;
+    margin: 20px auto;
+    font-size: 80px;
+    line-height: 160px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #b27cf5, #f28bbd);
+    border: 4px dashed #f28bbd;
+    outline: 6px solid #fff6fc;
+    outline-offset: -10px;
+  }
+
+  .stats { display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; margin: 20px 0; }
+  .stats span {
+    background: white;
+    padding: 8px 18px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(178, 124, 245, 0.25);
+  }
+
+  .bar {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 20px;
+    background: linear-gradient(135deg, #b27cf5, #f28bbd);
+    color: white;
+    font-weight: bold;
+  }
+
+  .row { display: flex; gap: 20px; flex-wrap: wrap; margin-top: 25px; }
+  .row > div { flex: 1; min-width: 220px; }
+
+  .feature {
+    background: white;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 4px 14px rgba(178, 124, 245, 0.2);
+  }
+  .feature .icon {
+    display: inline-block;
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+    font-size: 24px;
+    border-radius: 50%;
+    background: #e9d3fb;
+  }
+
+  .courses { background: linear-gradient(135deg, #b27cf5, #f28bbd); color: white; }
+  .courses p { color: white; }
+  .card {
+    background: white;
+    color: #2a2233;
+    border-radius: 16px;
+    padding: 12px 12px 20px;
+    text-align: left;
+    box-shadow: 0 8px 20px rgba(90, 40, 140, 0.25);
+    transition: 0.2s;
+  }
+  .card:hover { transform: translateY(-6px); }
+  .card .img {
+    height: 100px;
+    line-height: 100px;
+    text-align: center;
+    font-size: 48px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #dcd0ff, #f6c6dd);
+    margin-bottom: 10px;
+  }
+  .card h3 { margin: 5px 8px; font-size: 16px; }
+  .card p { margin: 5px 8px; font-size: 13px; color: #6f6579; }
+  .card b { margin: 8px; display: block; color: #b27cf5; font-size: 18px; }
+
+  footer { padding: 20px; text-align: center; font-size: 13px; color: #6f6579; }
+
+  @media (max-width: 600px) {
+    header, section { padding: 20px; }
+    h1 { font-size: 26px; }
+    nav a { margin: 0 10px 0 0; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <div class="logo">🌸 Konewka<span>SA</span></div>
+    <nav>
+      <a href="#about">Kim jesteśmy</a>
+      <a href="#internship">Staże</a>
+      <a href="#courses">Kursy</a>
+      <a href="#contact">Kontakt</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h1>Odkryj swój potencjał – poznawaj, ucz się i rozwijaj się! 🚀</h1>
+    <p>Witamy w Konewka SA! Wybieraj spośród kursów przygotowanych przez ekspertów i rozwijaj skrzydła dzięki interaktywnej nauce.</p>
+    <div class="circle">💻</div>
+    <div class="stats">
+      <span>📊 <b>1000+</b> studentów</span>
+      <span>🎓 <b>100+</b> mentorów</span>
+    </div>
+    <a class="btn" href="#contact">Zapytaj o ofertę</a>
+    <a class="btn white" href="#courses">Wypróbuj teraz</a>
+  </section>
+
+  <div class="bar">
+    <span>Skibau Druk Ścienny</span><span>Stromer</span><span>Sokół Bierdzany</span><span>Odra Opole</span>
+  </div>
+
+  <section id="internship">
+    <h2>Zyskaj dzięki naszej nauce online</h2>
+    <div class="row">
+      <div class="feature"><div class="icon">🎓</div><h3>Dyplom online</h3><p>Zachowuje esencję Twojej pracy i wiedzy.</p></div>
+      <div class="feature"><div class="icon">📜</div><h3>Certyfikaty</h3><p>Ważne certyfikaty i nagrody.</p></div>
+      <div class="feature"><div class="icon">💼</div><h3>Praca po kursie</h3><p>Pomoc w rekrutacji i oferty pracy.</p></div>
+    </div>
+  </section>
+
+  <section class="courses" id="courses">
+    <h2>Nasze popularne kursy</h2>
+    <p>Tematy, które porządkują wiedzę i sprawdzą się zarówno u początkujących, jak i zaawansowanych.</p>
+    <div class="row">
+      <div class="card">
+        <div class="img">💻</div>
+        <h3>JAVA Full Stack Development</h3>
+        <p>Od podstaw języka po budowę pełnej aplikacji webowej.</p>
+        <b>149,00 zł</b>
+      </div>
+      <div class="card">
+        <div class="img">🐍</div>
+        <h3>Python Full Stack Development</h3>
+        <p>Backend, bazy danych i automatyzacja krok po kroku.</p>
+        <b>149,00 zł</b>
+      </div>
+      <div class="card">
+        <div class="img">🎨</div>
+        <h3>HTML i CSS Full Stack Development</h3>
+        <p>Nowoczesne strony responsywne od zera do wdrożenia.</p>
+        <b>99,00 zł</b>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Cieszymy się, że dołączasz do naszej przygody ✨</h2>
+    <p>Masz pytania lub potrzebujesz pomocy? Napisz do nas – wspieramy Cię na każdym kroku.</p>
+    <a class="btn" href="mailto:kontakt@navskills.pl">Dołącz do nas</a>
+  </section>
+
+  <footer>Konewka SA by Romuald Konewka</footer>
+
+</div>
+</body>
+</html>
