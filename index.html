@@ -218,25 +218,5 @@ a.btn,a.pill{display:inline-block}
   </section>
 
 </div>
-<script>
-document.querySelectorAll('a[href^="#"]').forEach(function(a){
-  a.addEventListener('click',function(e){
-    var id=a.getAttribute('href');
-    e.preventDefault();
-    if(id.length>1){var t=document.querySelector(id);if(t)t.scrollIntoView({behavior:'smooth'});}
-    else{window.scrollTo({top:0,behavior:'smooth'});}
-  });
-});
-var q=document.getElementById('q'),cards=document.querySelectorAll('#cardList .card'),empty=document.getElementById('empty');
-function filter(){
-  var v=q.value.trim().toLowerCase(),n=0;
-  cards.forEach(function(c){var ok=c.textContent.toLowerCase().indexOf(v)>-1;c.hidden=!ok;if(ok)n++;});
-  empty.hidden=n>0;
-}
-q.addEventListener('input',filter);
-document.querySelector('.searchbox').addEventListener('submit',function(){
-  filter();document.getElementById('courses').scrollIntoView({behavior:'smooth'});
-});
-</script>
 </body>
 </html>
